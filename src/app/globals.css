@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  /* ---- Brand Colors (Black & White — Nextgen style) ---- */
+  --color-primary: #111111;
+  --color-primary-light: #333333;
+  --color-primary-dark: #000000;
+  --color-sage: #555555;
+  --color-sage-light: #777777;
+  --color-cream: #FFFFFF;
+  --color-cream-dark: #F5F5F5;
+  --color-warm-white: #FAFAFA;
+
+  /* ---- Badge Colors ---- */
+  --color-badge-promo: #111111;
+  --color-badge-new: #111111;
+  --color-badge-best: #D4A853;
+
+  /* ---- Text Colors ---- */
+  --color-text-primary: #111111;
+  --color-text-secondary: #444444;
+  --color-text-muted: #999999;
+
+  /* ---- Utility Colors ---- */
+  --color-border: #E8E8E8;
+  --color-whatsapp: #25D366;
+  --color-error: #DC2626;
+  --color-success: #16A34A;
+  --color-warning: #F59E0B;
+
+  /* ---- Typography ---- */
+  --font-serif: "Poppins", system-ui, sans-serif;
+  --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
+
+  /* ---- Border Radius ---- */
+  --radius-card: 0.75rem;
+  --radius-badge: 6rem;
+  --radius-button: 6rem;
+
+  /* ---- Shadows ---- */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --shadow-header: 0 1px 0px rgba(0, 0, 0, 0.06);
+}
+
+/* ---- Base Styles ---- */
+@layer base {
+  body {
+    @apply bg-cream text-text-primary font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-semibold tracking-tight;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F5F5F5;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #CCCCCC;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #999999;
+  }
+}
+
+/* ---- Utility Classes ---- */
+@layer utilities {
+  .container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
